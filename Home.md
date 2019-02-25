@@ -4,9 +4,9 @@ data scrolling figure. Specifically, it allows adding/editing event markers, fla
 channels/components, flagging time periods and displaying the 
 properties of the marks structure. This extension provides an interface and "marks" 
 data structure for managing the flagging of channels/components and time periods.
-This extension also provides tools for epoching the data for artifact 
+This extension also provides tools for epoching the data for artefact 
 detection then concatenating the data back into a continuous form while storing the 
-rejection information in the "marks" structure.  
+rejection information in the "marks" structure.
 
 *** 
 
@@ -38,7 +38,7 @@ Property grid using JIDE implementation, by Levente Hunyadi*
 ***
 
 # Getting Started
-The vised marks extension is a multipurpose tool that has many useful features for visualising and editing EEG data. Its functions can be summarised in to three main categories:  
+The vised marks extension is a multipurpose tool that has many useful features for visualising and editing EEG data. Its functions can be summarised into three main categories:  
 1. Manually edit the data by interacting with the scroll data and placing marks manually.  
 2. Editing the data by running scripts that mark the data during times of specified criteria.  
 3. Epoching and concatenating the data using the marks structure in order to apply effects specific to either data type.  
@@ -47,7 +47,8 @@ Vised marks is designed based off a *marks* structure that latches onto the time
 
 # :warning: Set Up Figure Renderer :warning:
 Depending on your operating system and the default setting you are using you may need to type the following code into your MATLAB command window before each session. It mostly appears to be required when running MATLAB versions earlier than 2014b. This will ensure that the plots will open correctly, and you can avoid this error.  
-![javaerror](/uploads/92c551cd60a6dac723f711cb3b610f12/javaerror.png)  
+![javaerror](/home/bucanl/Pictures/vised_marks_wiki/javaerror.png)
+
 
 ```matlab
 set(0, 'DefaultFigureRenderer', 'OpenGL')
