@@ -1,12 +1,16 @@
+**Table of Contents**
+- [Epoching Data](#epoching-data)
+- [Concatenating Data](#concatenating-data)
+
 # Epoching Data
 Epoching data allows time slices to be constructed. It is important to use the following procedure to epoch the data rather then the native EEGLAB method. This method does the exact same thing as the native EEGLAB epoching except it recognizes the new marks structure inside of EEG and will not accidentally remove it.
 
 To get started go to:
-* *Tools-> Marks -> epoching/concatenate data -> Epoch Data into Regular Intervals*
+* *Tools -> Marks -> epoching/concatenate data -> Epoch Data into Regular Intervals*
 
 ![marksepochcat](/uploads/62091d9dc2bb47f25531db967a3c4ecd/marksepochcat.png)  
 The pop up will ask you for:  
-* Epoch recurrence interval: how separated the epochs will be in seconds(default is 1 sec).  
+* Epoch recurrence interval: how separated the epochs will be in seconds (default is 1 sec).  
 * Epoch Time limits: the length of time associated with the epoch events in seconds (default is [0 1]), but [-1 0] is also very common in order to collect the first second of data.
 * Selection for keeping boundary events in the epochs where the occur: Keep epochs that would be normally dropped if a boundary event existed in them (Default is Yes)
 * Specifies the removal of the baseline duration: in seconds from beginning of epoch (Default `""` does not remove baseline)
