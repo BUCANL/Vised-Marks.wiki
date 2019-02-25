@@ -1,11 +1,14 @@
 **Table of Contents**
 
-[[_TOC_]]
+- [Configuration](#configuration)
+- [Visual Editing Options](#visual-editing-options)
+- [EEG Plot Options](#eeg-plot-options)
+- [Marks Property Options](#marks-property-options)
 
 # Configuration  
-The vised configuration editor allows users to customize their vised plot behvaiour. The user interface produces a configuration file that can be loaded as the default for future projects.
+The vised configuration editor allows users to customise their vised plot behaviour. The user interface produces a configuration file that can be loaded as the default for future projects.
 
-**Note:** Saving the vised configuration after personalizing settings can save a lot of time!
+**Note:** Saving the vised configuration after personalising settings can save a lot of time!
 
 ![manscrollplotoptionspic](/uploads/3ac7c027f2cec31c32895228c5a51dee/manscrollplotoptionspic.png)
 
