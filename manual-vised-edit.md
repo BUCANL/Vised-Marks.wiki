@@ -136,6 +136,7 @@ Additionally and even more importantly clicking the `| Update EEG Structure |` b
 ***
 
 *Updated/Verified by Brad Kennedy on 2017-08-16*
+
 *Updated/Verified by Mike Cichonski on 2019-02-26*
 
 [ :arrow_up: Top of Page](#)  
