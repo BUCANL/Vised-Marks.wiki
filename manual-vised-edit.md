@@ -1,6 +1,12 @@
 **Table of Contents**
 
-[[_TOC_]]
+- [Getting Started](#getting-started)
+- [Editing Marks Visually](#editing-marks-visually)
+- [Adding a Mark](#adding-a-mark)
+- [Removing a Mark](#removing-a-mark)
+- [Defaults](#defaults)
+- [Completing the Session](#completing-the-session)
+
 # Getting Started
 Editing data using this method is a manual way for you to inspect the scroll data and at the same time mark it up into different components.
 This method can be used before and after [editing the data using scripts](vised), depending on what aspects of the data you are looking at.  Marks can help you visually interpret the data and will also save the marks selections on the data that you have made. This information can be used later to isolate or chop up the data into the different selections.
@@ -130,6 +136,7 @@ Additionally and even more importantly clicking the `| Update EEG Structure |` b
 ***
 
 *Updated/Verified by Brad Kennedy on 2017-08-16*
+*Updated/Verified by Mike Cichonski on 2019-02-26*
 
 [ :arrow_up: Top of Page](#)  
 [ :house: Home](home)
