@@ -1,6 +1,7 @@
 **Table of Contents**
 
-[[_TOC_]]
+- [Creating Marks by Using Scripts](#creating-marks-by-using-scripts)
+
 # Creating Marks by Using Scripts   
 Marks can be generated from computing a flag structure based on any criteria you would like. Creating functions that test the data for particular features is easily done by generating a script.     
 
