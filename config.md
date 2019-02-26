@@ -10,21 +10,21 @@ The vised configuration editor allows users to customise their vised plot behavi
 
 **Note:** Saving the vised configuration after personalising settings can save a lot of time!
 
-![manscrollplotoptionspic](/uploads/3ac7c027f2cec31c32895228c5a51dee/manscrollplotoptionspic.png)
+![manscrollplotoptionspic](http://www.cosc.brocku.ca/~tk11br/vised_marks_wiki/manscrollplotoptionspic.png)
 
 ***  
 
 This page outlines accessing the configuration interface and explaining each of the elements you can modify. In EEGLAB go to:  
 
 * *File -> Vised Configuration*  
-![findvisedconfig](/uploads/2b12af5b451de497e40f34a965851cd0/findvisedconfig.png)
+![findvisedconfig](http://www.cosc.brocku.ca/~tk11br/vised_marks_wiki/findvisedconfig.png)
 
 If you already have a configuration file you can load it by clicking **Load Vised Config** and browsing to the file location.  
 
-![visedconfig](/uploads/33df7924687002ecb4bcd2ba741e26ae/visedconfig.png)
+![visedconfig](http://www.cosc.brocku.ca/~tk11br/vised_marks_wiki/visedconfig.png)
 
 # Visual Editing Options  
-The first group of configuration options deal with assigning hotkeys to different plotting functions. These will allow you to quickly add visual marks to the the data scroll plot when using the [Editing Marks Visually](https://git.sharcnet.ca/bucanl_eeglab_extensions/vised_marks/wikis/manual-vised-edit) method. 
+The first group of configuration options deal with assigning hotkeys to different plotting functions. These will allow you to quickly add visual marks to the the data scroll plot when using the [Editing Marks Visually](https://github.com/BUCANL/Vised-Marks/wiki/manual-vised-edit) method. 
  
 **Quick Event Create**  
 * String event type to immediately add (without pop up window) when alternate press ([ctrl + left-click] or [right-click]) is executed on the eegplot data axis. This option overwrites any other specification for altselectcommand at run time {Default = '' = no quick event}.
@@ -58,7 +58,7 @@ All of the select commands above use cell arrays to capture the field data. Make
 * **function_called('key_action1','key_value1'...'key_action2','key_value2'...)**  
 * Each on a new line with a semicolon at the end.  
 
-![cellarrayjustfunc](/uploads/d578a3dbee9c501adce25ece22859dc8/cellarrayjustfunc.png)
+![cellarrayjustfunc](http://www.cosc.brocku.ca/~tk11br/vised_marks_wiki/cellarrayjustfunc.png)
 
 ***  
 
@@ -69,9 +69,9 @@ This select command uses a cell array to capture the field data. Make sure you f
 * **key_press,function_called('key_action1','key_value1'...'key_action2','key_value2'...)**  
 * Each on a separate line      
 
-First is the keyboard key that you going to assign a certain action to. Next a comma, then the function that you be calling with this key press, most commonly this will be *ve_eegplot()* or  *ve_edit()*. The inputs to these functions are explained in more detail on the [Edit Data Visually](https://git.sharcnet.ca/bucanl_eeglab_extensions/vised_marks/wikis/manual-vised-edit) page.
+First is the keyboard key that you going to assign a certain action to. Next a comma, then the function that you be calling with this key press, most commonly this will be *ve_eegplot()* or  *ve_edit()*. The inputs to these functions are explained in more detail on the [Edit Data Visually](https://github.com/BUCANL/Vised-Marks/wiki/manual-vised-edit#editing-marks-visually) page.
 
-![ketstringcommand](/uploads/2f96cf0a9d2babdee1514a259ca28a1d/ketstringcommand.png)
+![ketstringcommand](http://www.cosc.brocku.ca/~tk11br/vised_marks_wiki/ketstringcommand.png)
 
 
 # EEG Plot Options    
@@ -109,7 +109,7 @@ The second group of configuration options deal with creating a default setting f
 
 **Overlay Data [data2]**  
 * [float array] identical size to the original data and plotted on top of it.
- * This is particualary useful when comparing an artifact corrected dataset with its predecessor. You can see both side by side and determine what parts you should keep from  each.
+ * This is particularly useful when comparing an artefact corrected dataset with its predecessor. You can see both side by side and determine what parts you should keep from  each.
 
 **Button Command  [command]**  
 * ['string'] Matlab command to evaluate when the 'REJECT' button is clicked. The 'REJECT' button is visible only if this parameter is not empty. As explained in the "Output" section below, the variable TMPREJ' contains the rejected windows (see the functions eegplot2event() and eegplot2trial()).
@@ -156,6 +156,8 @@ This last section of the configuration deals with adjusting how your marks will 
 * Alpha is a value between 0 and 1 where 0 = transparent and 1 = opaque {default .7}.  
 
 ***  
+
+*Updated/Verified by Mike Cichonski on 2019-02-26*
 
 [ :arrow_up: Top of Page](#)  
 [ :house: Home](home)
