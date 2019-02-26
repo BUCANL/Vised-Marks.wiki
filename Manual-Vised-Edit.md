@@ -134,7 +134,7 @@ From this interface you can either create an **event** or a **toggle a channel**
 # Completing the Session
 Once you have marked the data as you would like, you will need to click the `| Update EEG Structure |` button at the bottom right of the window. This will take the marks that you have added/removed/modified and update them in the EEG.marks structure, which will essentially save your changes so that the next time the data is loaded you will see your updated marks.
 
-**NOTE: Clicking `| Update EEG Structure |` does NOT delete/purge the selected channels/components or time points. It merely marks them in the EEG.marks structure, which could later be used to purge the marked data.**
+**NOTE:** Clicking `| Update EEG Structure |` does NOT delete/purge the selected channels/components or time points. It merely marks them in the EEG.marks structure, which could later be used to purge the marked data.
 
 ***
 
