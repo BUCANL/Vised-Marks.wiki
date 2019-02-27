@@ -65,7 +65,7 @@ Select one or two events to treat as a start and stop marker for marking time pe
  * Critical inter-flag gap:
 This is the minimum/maximum gap needed between events to be considered. The default is set to 3 seconds so the mark will only highlight when the wait time between the events is longer than 3 seconds for minimum. If you use the maximum option than you could mark the event gaps that are shorter than your time if you wanted.
  * Gap Marks Reference Points:  
-Only the 'both' option currently works. 
+**NOTE:** Only the 'both' option currently works. 
  * Offset:   
 This modifies the gaps by either adding or subtracting from the amount of flagged time points in each gap in either direction. For example, if a 3000ms gap is marked from time points 1001 to 4000 (assuming a sample rate of 1000Hz), and we set the offset to [1000 -500], it will adjust the gap to only cover time points 2001 to 3500.
  * New Mark Label:
@@ -94,7 +94,7 @@ In this GUI you can add, clear or delete you marks.
  * Mark Label: Select the mark that you wish to change. Or type in the name of the new mark you are creating.  
  * New Time Mark Color: If you are adding, chose the color of the mark for vised display.
  * Line and Tag Color: If you are adding, chose the color of the line and the color of the tag for vised display.
- * Mark Order: This specifies the order that the color for a particular mark is drawn (applies to chan_info and comp_info only). The default is 1. If the number is higher, and a particular channel or component is marked for multiple reasons, the marks with the highest numbers will be drawn last, which means only the color for the highest ranked mark will be visible.
+ * Mark Order: When plotting the scalp channels/components with the vised scroll plot, this determines the Z-axis location of the trace. Values below 0 appear behind the time marks and values above 0 appear in front of the time marks. This is used to determine which type of channel/component marks appear in front of others in the scroll plot. If a particular channel or component is marked for multiple reasons, the mark with the highest order value will be drawn last, which means only the color for the highest ranked mark will be visible.
 
 ![addsubmarks](http://www.cosc.brocku.ca/~tk11br/vised_marks_wiki/addsubmarks.png)
 
