@@ -19,15 +19,15 @@ The functions used in this extension can be summarised into two categories: mark
 
 # Marks
 **branch_func**  
-> **marks_eeg_regepochs.m**  
+>**marks_eeg_regepochs.m**  
  >* Convert a continuous dataset into consecutive epochs of a specified regular length by adding dummy events of a specified type and epoch the data around these events. Alternatively only insert events for extracting these epochs. May be used to split up continuous data for artefact rejection followed by ICA decomposition. The computed EEG.icaweights and EEG.icasphere matrices may then be exported to the continuous dataset and/or to its epoched descendants.  
 > 
-> **marks_pop_epoch.m**  
+>**marks_pop_epoch.m**  
  >* Convert a continuous EEG dataset to epoched data by extracting data epochs time locked to specified event types or event indices. May also sub-epoch an already epoched dataset (if sub-epochs are same size or smaller). This pop_function calls epoch(). 
 > 
 
 **edit_marks_func** 
-> **marks_add_label.m**  
+>**marks_add_label.m**  
  >* Add a new mark for the specified mark info type.
 >
 >**marks_init.m**  
@@ -35,7 +35,7 @@ The functions used in this extension can be summarised into two categories: mark
 >
 
 **epoch_func** 
-> **marks_continuous2epochs.m**  
+>**marks_continuous2epochs.m**  
  >* Convert a continuous dataset into consecutive epochs of a specified regular length by adding dummy events of a specified type and epoch the data around these events. Alternatively only insert events for extracting these epochs. May be used to split up continuous data for artefact rejection followed by ICA decomposition. The computed EEG.icaweights and EEG.icasphere matrices may then be exported to the continuous dataset and/or to its epoched descendants.  
 >
 >**marks_epochs2continuous.m**  
@@ -43,7 +43,7 @@ The functions used in this extension can be summarised into two categories: mark
 >
 
 **measure_func** 
-> **chan_neighbour_r.m**  
+>**chan_neighbour_r.m**  
  >* Find channels with an unusually high correlation (bridged) or an unusually low correlation (low_r) to a specified number of neighbouring channels, given a specific set of criteria.
 >
 >**chan_variance.m**  
@@ -92,10 +92,10 @@ The functions used in this extension can be summarised into two categories: mark
 >
 
 **pop_func** 
-> **pop_continuous2epochs.m**  
+>**pop_continuous2epochs.m**  
  >* This function calls marks_continuous2epochs(), but with a popup menu to help set up the input arguments.  
 >
->**pop_epochs2continous.m**  
+>**pop_epochs2continuous.m**  
  >* This function calls marks_epochs2continuous(), but with a popup menu to help set up the input arguments.
  >
  > **NOTE:** This function is incomplete because it doesn't actually show a popup window.
@@ -118,59 +118,59 @@ The functions used in this extension can be summarised into two categories: mark
 
 # Vised
 **branch_func**  
-> **ve_eegplot.m**  
->  * Help Description  
+>**ve_eegplot.m**  
+ >* Scroll (horizontally and/or vertically) through multichannel data. Allows vertical scrolling through channels and manual marking and unmarking of data stretches or epochs for rejection.  
 > 
 
 **command_func** 
-> **ve_edit.m**  
- >* Help Description  
+>**ve_edit.m**  
+ >* This function is called whenever a specified key is pressed or the mouse is clicked/moved over an area of the ve_eegplot, and it is meant to edit the data in some way. Usually, this is used for selecting and deselecting time periods, channels, and components to be marked for rejection.
 >
 >**ve_update.m**  
- > * Help Description  
+ >* This function is meant to update and redraw the ve_eegplot to reflect any recent changes made to the EEG.marks structure.
 >
 
 **config_func**
 >**init_vised_config.m**  
- > * Help Description  
+ >* This re-initializes the vised configuration that specifies the parameters for displaying the ve_eegplot to the default values.
 >
-> **propgrid2visedconfig.m**  
- >* Help Description  
+>**propgrid2visedconfig.m**  
+ >* Save the property grid parameters that the user input into the vised_config property grid menu into the vised_config structure. This is typically called whenever the vised_config property grid menu is closed.
 >
 >**update_config.m**  
- > * Help Description  
+ >* Update a specified vised_config field. 
 >
-> **visedconfig2propgrid.m**  
- >* Help Description  
+>**visedconfig2propgrid.m**  
+ >* Populate the vised_config property grid with the parameters from the vised_config structure. This is typically called whenever the vised_config property grid menu is opened.
 >
 
 **external**
->* Property Grid:  This folder contain many functions that are used but they are not unique and were not developed for this plugin.
+>* Property Grid:  This folder contains many functions that are used but they are not unique and were not developed for this plugin.
 
 **misc_func** 
-> **object2varargin.m**  
- >* Help Description  
+>**object2varargin.m**  
+ >* Changes a structure into a cell of key/value pairs to be used as a variable argument input into a given function. 
 >
 >**struct2text_ve.m**  
- > * Help Description  
+ >* Used for saving a vised_config file from the vised_config structure. 
 >
 >**text2struct_ve.m**  
- > * Help Description  
+ >* Used for loading a vised_config file into the vised_config structure.
 >
 
 **pop_func** 
-> **pop_edit_vised_config.m**  
- >* Help Description  
+>**pop_edit_vised_config.m**  
+ >* This function calls propgrid2visedconfig(), but with a popup menu to help set up the input arguments. This is the menu you get by navigating to **File->Vised Configuration**.
 >
 >**pop_ve_edit.m**  
- > * Help Description  
+ >* Set parameters for editing events from the ve_eegplot figure window.
 >
 >**pop_vised.m**  
- > * Help Description  
+ >* Collect variables for visual editing of the scroll plot. This creates a popup menu with the current vised_config structure loaded into the property grid. This is the menu you get by navigating to **Edit->Visually edit in scroll plot**.
 >
 
 *** 
 
 *Updated/Verified by Mike Cichonski on 2019-02-27*
 
-[ :house: **Return to Main Page**](https://git.sharcnet.ca/bucanl_eeglab_extensions/vised_marks/wikis/home)  
+[ :house: **Return to Main Page**](https://github.com/BUCANL/Vised-Marks/wiki)  
