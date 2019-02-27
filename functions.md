@@ -64,7 +64,7 @@ The functions used in this extension can be summarised into two categories: mark
  >* Change all flag values within specified bounds to 1 for a given flag array. 
 >
 >**marks_label2index.m**  
- >* Returns an array of either the flag values for a particular label type, or the indices of the flag values that are equal to 1 (or greater than zero in the case of a continuous mark), or the indices of the boundaries between where the specified mark changes from 0 to 1.  
+ >* Returns an array of either the flag values for a particular label type, or the indices of the flag values that are equal to 1 (or greater than zero in the case of a continuous mark), or the indices of the boundaries where the specified mark changes from 0 to 1 or vice versa.  
 >
 >**marks_match_label.m**  
  > * Find all label names that contain a specified sub-label.
