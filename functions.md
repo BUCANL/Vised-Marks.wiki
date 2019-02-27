@@ -1,107 +1,119 @@
-[[_TOC_]]
+**Table of Contents**
+
+- [Introduction](#introduction)
+- [Function Descriptions](#function-descriptions)
+    - [Marks](#marks)
+    - [Vised](#vised)
 
 # Introduction  
-This plug in uses a multitude of functions and their descriptions can be found below.
+This plugin uses a multitude of functions, and their descriptions can be found below.
 You can also find the help descriptions of any function by running the command:
 
 ```matlab
 help function_name
 ```
 
-# Function Layout  
-The functions used in this extension can be summarised into _____ catagories  probably vised and marks
-
-need a graphic here to help explain!!!!!
-
-
 # Function Descriptions  
+
+The functions used in this extension can be summarised into two categories: marks and vised.
 
 # Marks
 **branch_func**  
 > **marks_eeg_regepochs.m**  
->  * Help Description  
+ >* Convert a continuous dataset into consecutive epochs of a specified regular length by adding dummy events of a specified type and epoch the data around these events. Alternatively only insert events for extracting these epochs. May be used to split up continuous data for artefact rejection followed by ICA decomposition. The computed EEG.icaweights and EEG.icasphere matrices may then be exported to the continuous dataset and/or to its epoched descendants.  
 > 
 > **marks_pop_epoch.m**  
->  * Help Description  
+ >* Convert a continuous EEG dataset to epoched data by extracting data epochs time locked to specified event types or event indices. May also sub-epoch an already epoched dataset (if sub-epochs are same size or smaller). This pop_function calls epoch(). 
 > 
 
 **edit_marks_func** 
 > **marks_add_label.m**  
- >* Help Description  
+ >* Add a new mark for the specified mark info type.
 >
 >**marks_init.m**  
- > * Help Description  
+ >* Initialize the EEG.marks structure if it doesn't exist yet. It creates a field for time_info, chan_info, and comp_info with nothing initially flagged. 
 >
 
 **epoch_func** 
 > **marks_continuous2epochs.m**  
- >* Help Description  
+ >* Convert a continuous dataset into consecutive epochs of a specified regular length by adding dummy events of a specified type and epoch the data around these events. Alternatively only insert events for extracting these epochs. May be used to split up continuous data for artefact rejection followed by ICA decomposition. The computed EEG.icaweights and EEG.icasphere matrices may then be exported to the continuous dataset and/or to its epoched descendants.  
 >
->**marks_epoches2continuous.m**  
- > * Help Description  
+>**marks_epochs2continuous.m**  
+ >* Concatenate a windowed dataset (EEG.trials > 1) back into a continuous dataset.  
 >
 
 **measure_func** 
 > **chan_neighbour_r.m**  
- >* Help Description  
+ >* Find channels with an unusually high correlation (bridged) or an unusually low correlation (low_r) to a specified number of neighbouring channels, given a specific set of criteria.
 >
 >**chan_variance.m**  
- > * Help Description  
+ > * Returns an array of variance values for each channel. The variance measure could be the standard deviation (default), the absolute distance from the mean, or the standard deviation of the spectral distribution.
 >
 >**fisherz.m**  
- > * Help Description  
+ >* Takes an R value as input and transforms it into a Z-score using the Fisher's Z-transform.
+>
+>**marks_array2flags.m**  
+ >* Takes an array of values corresponding to the size of one of the dimensions of the EEG.data array as input, and adds marks to the EEG.marks structure based on a specified set of criteria applied to the input array. If the criteria is met for a given time point or channel, the corresponding index is marked with a 1. Otherwise, it is marked with a 0.
 >
 >**values2flags.m**  
- > * Help Description  
+ >* Takes an array of values corresponding to the size of one of the dimensions of the EEG.data array as input, and adds marks to the EEG.marks structure based on a specified set of criteria applied to the input array. If the criteria is met for a given time point or channel, the corresponding index is marked with a 1. Otherwise, it is marked with a 0 *(deprecated)*.
 >
 
 **misc_func** 
 > **marks_bound2flag.m**  
- >* Help Description  
+ >* Change all flag values within specified bounds to 1 for a given flag array. 
 >
 >**marks_label2index.m**  
- > * Help Description  
+ >* Returns an array of either the flag values for a particular label type, or the indices of the flag values that are equal to 1 (or greater than zero in the case of a continuous mark), or the indices of the boundaries between where the specified mark changes from 0 to 1.  
 >
 >**marks_match_label.m**  
- > * Help Description  
+ > * Find all label names that contain a specified sub-label.
 >
 >**marks_moveflags.m**  
- > * Help Description  
+ >* Add a set of new non-data channels to the EEG.data array that reflect the EEG.marks.time_info flags, or move a set of non-data channels that reflect the time_info flags back into the EEG.marks.time_info structure.
 >
 >**mrgovlpnts.m**  
- > * Help Description  
+ >* Merge two EEG.marks flag arrays into one, such that the resulting array still only contains values between 0 and 1. If both flag arrays contain a 0 for a given time point or channel, the corresponding resulting value in the output array will be 0. Otherwise, it will be a 1.
 >
 >**padflags.m**  
- > * Help Description  
+ >* Add extra padding of a specified number of time points around specified time marks. This padding can be given any value (usually 0.5, but can also be 1).
 >
 >**reject2marks.m**  
- > * Help Description  
+ >* Transfer the flags from the native eeglab's EEG.reject structure into the vised_marks EEG.marks structure.
 >
 >**trimstd.m**  
- > * Help Description  
+ >* Calculate the trimmed standard deviation across time points for the EEG.data array (does not work across the channel dimension). 
+>
+>**ve_trimmean.m**  
+ >* Calculate the trimmed mean across time points or channels for the EEG.data array.
+>
+>**ve_trimstd.m**  
+ >* Calculate the trimmed standard deviation across time points or channels for the EEG.data array.
 >
 
 **pop_func** 
 > **pop_continuous2epochs.m**  
- >* Help Description  
+ >* This function calls marks_continuous2epochs(), but with a popup menu to help set up the input arguments.  
 >
 >**pop_epochs2continous.m**  
- > * Help Description  
+ >* This function calls marks_epochs2continuous(), but with a popup menu to help set up the input arguments.
+ >
+ > **NOTE:** This function is incomplete because it doesn't actually show a popup window.
 >
 >**pop_marks_add_label.m**  
- > * Help Description  
+ >* This function calls marks_add_label(), but with a popup menu to help set up the input arguments.
 >
 >**pop_marks_event_gap.m**  
- > * Help Description  
+ >* Select an area of time between or around the specified event markers. This may be added to an already existing time_info mark, or a brand new time_info mark could be created.
 >
 >**pop_marks_flag_gap.m**  
- > * Help Description  
+ >* Select an area of time between a set of already existing specified time marks. Usually, this is meant to identify and mark excessively short periods of time between areas of time marked for rejection. This may be added to an already existing time_info mark, or a brand new time_info mark could be created.
 >
 >**pop_marks_merge_labels.m**  
- > * Help Description  
+ >* Merges two or more marks of specified types into one. Usually, this is used to merge all the different types of marks into the **manual** flag array.
 >
 >**pop_marks_select_data.m**  
- > * Help Description  
+ >* Select a subset of data corresponding to a specified mark label. This function is also called by navigating to **Tools->Marks->Select data** in the drop down menu and populating all the fields in the menu that pops up. See [Selecting Marks](https://github.com/BUCANL/Vised-Marks/wiki/Selecting-and-Editing-Marks#selecting-marks) for more details. Use this function to remove bad time points, channels, or components from the EEG structure. This function also adjusts the EEG.marks structure indices to match the newly purged EEG.data array.
 >
 
 # Vised
@@ -118,7 +130,10 @@ need a graphic here to help explain!!!!!
  > * Help Description  
 >
 
-**config_func** 
+**config_func**
+>**init_vised_config.m**  
+ > * Help Description  
+>
 > **propgrid2visedconfig.m**  
  >* Help Description  
 >
@@ -128,12 +143,9 @@ need a graphic here to help explain!!!!!
 > **visedconfig2propgrid.m**  
  >* Help Description  
 >
->**visedconfig_obj.m**  
- > * Help Description  
->
 
-**External**
-* Property Grid:  This folder contain many functions that are used but they are not unique and were not developed for this function.
+**external**
+>* Property Grid:  This folder contain many functions that are used but they are not unique and were not developed for this plugin.
 
 **misc_func** 
 > **object2varargin.m**  
@@ -157,7 +169,8 @@ need a graphic here to help explain!!!!!
  > * Help Description  
 >
 
-
 *** 
+
+*Updated/Verified by Mike Cichonski on 2019-02-27*
 
 [ :house: **Return to Main Page**](https://git.sharcnet.ca/bucanl_eeglab_extensions/vised_marks/wikis/home)  
