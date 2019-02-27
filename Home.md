@@ -29,8 +29,8 @@ Property grid using JIDE implementation, by Levente Hunyadi*
 * [Selecting, Editing and Creating Advanced Marks](selecting-marks) 
 
 **Marks Design**  
-* [Vised Marks Design and Structures](marks-design)
-* [Functions](https://git.sharcnet.ca/bucanl_eeglab_extensions/vised_marks/wikis/functions)
+* [Vised Marks Design and Structures](marks)
+* [Functions](functions)
 
 **Reference and Help**    
 * [Contributing and Contacting Us](contributing)  
