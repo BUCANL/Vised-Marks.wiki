@@ -152,10 +152,10 @@ The functions used in this extension can be summarised into two categories: mark
  >* Changes a structure into a cell of key/value pairs to be used as a variable argument input into a given function. 
 >
 >**struct2text_ve.m**  
- >* Used for saving a vised_config file from the vised_config structure. 
+ >* Save the vised_config structure from the workspace to a formatted text file. 
 >
 >**text2struct_ve.m**  
- >* Used for loading a vised_config file into the vised_config structure.
+ >* Read a formatted text file into the workspace as a vised_config structure.
 >
 
 **pop_func** 
@@ -164,6 +164,8 @@ The functions used in this extension can be summarised into two categories: mark
 >
 >**pop_ve_edit.m**  
  >* Set parameters for editing events from the ve_eegplot figure window.
+ >    * If there are no events near the time point of the button press the user is given the option of either entering a new event into the data or toggling a bad channel status. If the "Edit events" check box is selected the string in the "Event tupe" edit box will be the "type" of the new event (note that while the "Event editing procedure" popup menu is present in this UI it is only populated by "New"). If the "Toggle bad channel status" check box is selected the bad channel status of the channel identified by the label in the "Channel selection" popup menu will alternate (this alternation affects the EEG.chanlocs.badchan field by setting it to 0 or 1).
+>    * If there are events close to the time point of the button press the user is given the option of selecting among existing events (within +/-20 points of the button press) using the "Event close to press" popup menu, then perform a procedure listed in the "Event editing procedure" (New, Edit, Delete). Note: In this case if a new event name is entered into the "Event type" edit box the only procedure that makes sense is "New", but the other options are still available in the "Event editing procedure" popup box and will produce errors if used.
 >
 >**pop_vised.m**  
  >* Collect variables for visual editing of the scroll plot. This creates a popup menu with the current vised_config structure loaded into the property grid. This is the menu you get by navigating to **Edit->Visually edit in scroll plot**.
@@ -171,6 +173,6 @@ The functions used in this extension can be summarised into two categories: mark
 
 *** 
 
-*Updated/Verified by Mike Cichonski on 2019-02-27*
+*Updated/Verified by Mike Cichonski on 2019-02-28*
 
 [ :house: **Return to Main Page**](https://github.com/BUCANL/Vised-Marks/wiki)  
