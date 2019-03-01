@@ -15,12 +15,12 @@ help function_name
 
 # Function Descriptions  
 
-The functions used in this extension can be summarised into two categories: marks and vised.
+The functions used in this extension can be summarised into two categories: **Marks** and **Vised**. The **Marks** functions deal with manipulating the data using the EEG.marks structure, and making sure it is synchronized with the rest of the EEG structure. The **Vised** functions deal with plotting, visualizing, and interacting with the data using the vised scroll plot, as well as setting up all the configuration parameters to perform these functions.
 
 # Marks
 **branch_func**  
 >**marks_eeg_regepochs.m**  
- >* Convert a continuous dataset into consecutive epochs of a specified regular length by adding dummy events of a specified type and epoch the data around these events. Alternatively only insert events for extracting these epochs. May be used to split up continuous data for artefact rejection followed by ICA decomposition. The computed EEG.icaweights and EEG.icasphere matrices may then be exported to the continuous dataset and/or to its epoched descendants.  
+ >* Convert a continuous dataset into consecutive epochs of a specified regular length by adding dummy events of a specified type and epoch the data around these events. Alternatively, only insert events for extracting these epochs. May be used to split up continuous data for artefact rejection followed by ICA decomposition. The computed EEG.icaweights and EEG.icasphere matrices may then be exported to the continuous dataset and/or to its epoched descendants.  
 > 
 >**marks_pop_epoch.m**  
  >* Convert a continuous EEG dataset to epoched data by extracting data epochs time locked to specified event types or event indices. May also sub-epoch an already epoched dataset (if sub-epochs are same size or smaller). This pop_function calls epoch(). 
@@ -47,21 +47,21 @@ The functions used in this extension can be summarised into two categories: mark
  >* Find channels with an unusually high correlation (bridged) or an unusually low correlation (low_r) to a specified number of neighbouring channels, given a specific set of criteria.
 >
 >**chan_variance.m**  
- > * Returns an array of variance values for each channel. The variance measure could be the standard deviation (default), the absolute distance from the mean, or the standard deviation of the spectral distribution.
+ > * Returns an array of variance values for each channel. The variance measure could be the standard deviation (default), the absolute distance from the mean, or the deviation from the mean of the spectral distribution.
 >
 >**fisherz.m**  
  >* Takes an R value as input and transforms it into a Z-score using the Fisher's Z-transform.
 >
 >**marks_array2flags.m**  
- >* Takes an array of values corresponding to the size of one of the dimensions of the EEG.data array as input, and adds marks to the EEG.marks structure based on a specified set of criteria applied to the input array. If the criteria is met for a given time point or channel, the corresponding index is marked with a 1. Otherwise, it is marked with a 0.
+ >* Takes an array of values corresponding to the size of one of the dimensions of the EEG.data array as input, and adds marks to the EEG.marks structure based on a specified set of criteria applied to the input array. If the criteria is met for a given time point or channel, the corresponding index is flagged.
 >
 >**values2flags.m**  
- >* Takes an array of values corresponding to the size of one of the dimensions of the EEG.data array as input, and adds marks to the EEG.marks structure based on a specified set of criteria applied to the input array. If the criteria is met for a given time point or channel, the corresponding index is marked with a 1. Otherwise, it is marked with a 0 *(deprecated)*.
+ >* Takes an array of values corresponding to the size of one of the dimensions of the EEG.data array as input, and adds marks to the EEG.marks structure based on a specified set of criteria applied to the input array. If the criteria is met for a given time point or channel, the corresponding index is flagged. *(deprecated)*.
 >
 
 **misc_func** 
 > **marks_bound2flag.m**  
- >* Change all flag values within specified bounds to 1 for a given flag array. 
+ >* Change all flag values within specified bounds to 1 for a given flag array. This function is used by pop_marks_event_gap() and pop_marks_flag_gap().
 >
 >**marks_label2index.m**  
  >* Returns an array of either the flag values for a particular label type, or the indices of the flag values that are equal to 1 (or greater than zero in the case of a continuous mark), or the indices of the boundaries where the specified mark changes from 0 to 1 or vice versa.  
@@ -107,7 +107,7 @@ The functions used in this extension can be summarised into two categories: mark
  >* Select an area of time between or around the specified event markers. This may be added to an already existing time_info mark, or a brand new time_info mark could be created.
 >
 >**pop_marks_flag_gap.m**  
- >* Select an area of time between a set of already existing specified time marks. Usually, this is meant to identify and mark excessively short periods of time between areas of time marked for rejection. This may be added to an already existing time_info mark, or a brand new time_info mark could be created.
+ >* Select an area of time between a specified set of already existing flagged time marks. Usually, this is meant to identify and mark excessively short periods of time between areas of flagged time periods. This may be added to an already existing time_info mark, or a brand new time_info mark could be created.
 >
 >**pop_marks_merge_labels.m**  
  >* Merges two or more marks of specified types into one. Usually, this is used to merge all the different types of marks into the **manual** flag array.
@@ -127,7 +127,7 @@ The functions used in this extension can be summarised into two categories: mark
  >* This function is called whenever a specified key is pressed or the mouse is clicked/moved over an area of the ve_eegplot, and it is meant to edit the data in some way. Usually, this is used for selecting and deselecting time periods, channels, and components to be marked for rejection.
 >
 >**ve_update.m**  
- >* This function is meant to update and redraw the ve_eegplot to reflect any recent changes made to the EEG.marks structure.
+ >* This function is meant to update the EEG.marks structure to reflect the changes made using the ve_eegplot. This function is called upon pressing the **Update EEG structure** button.
 >
 
 **config_func**
@@ -135,7 +135,7 @@ The functions used in this extension can be summarised into two categories: mark
  >* This re-initializes the vised configuration that specifies the parameters for displaying the ve_eegplot to the default values.
 >
 >**propgrid2visedconfig.m**  
- >* Save the property grid parameters that the user input into the vised_config property grid menu into the vised_config structure. This is typically called whenever the vised_config property grid menu is closed.
+ >* Save the property grid parameters that the user input into the vised_config property grid menu to the vised_config structure. This is typically called whenever the vised_config property grid menu is closed by pressing **Ok**.
 >
 >**update_config.m**  
  >* Update a specified vised_config field. 
@@ -149,18 +149,18 @@ The functions used in this extension can be summarised into two categories: mark
 
 **misc_func** 
 >**object2varargin.m**  
- >* Changes a structure into a cell of key/value pairs to be used as a variable argument input into a given function. 
+ >* Changes a structure into a cell of key/value pairs to be used as a variable argument input into a given function. Currently, this function is only used by pop_vised()
 >
 >**struct2text_ve.m**  
- >* Save the vised_config structure from the workspace to a formatted text file. 
+ >* Save the fields from the vised_config property grid to a formatted *.cfg text file. 
 >
 >**text2struct_ve.m**  
- >* Read a formatted text file into the workspace as a vised_config structure.
+ >* Read a formatted *.cfg text file into the vised_config property grid.
 >
 
 **pop_func** 
 >**pop_edit_vised_config.m**  
- >* This function calls propgrid2visedconfig(), but with a popup menu to help set up the input arguments. This is the menu you get by navigating to **File->Vised Configuration**.
+ >* This function displays a popup menu to help set up the input arguments, and then calls propgrid2visedconfig() . This is the menu you get by navigating to **File->Vised Configuration**.
 >
 >**pop_ve_edit.m**  
  >* Set parameters for editing events from the ve_eegplot figure window.
@@ -173,6 +173,6 @@ The functions used in this extension can be summarised into two categories: mark
 
 *** 
 
-*Updated/Verified by Mike Cichonski on 2019-02-28*
+*Updated/Verified by Mike Cichonski on 2019-03-01*
 
 [ :house: **Return to Main Page**](https://github.com/BUCANL/Vised-Marks/wiki)  
