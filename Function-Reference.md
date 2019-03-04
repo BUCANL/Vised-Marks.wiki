@@ -1,12 +1,11 @@
 The functions used in this extension can be summarised into two categories: **Marks** and **Vised**. The **Marks** functions deal with manipulating the data using the EEG.marks structure, and making sure it is synchronized with the rest of the EEG structure. The **Vised** functions deal with plotting, visualizing, and interacting with the data using the vised scroll plot, as well as setting up all the configuration parameters to perform these functions.
 
 # Marks
-**branch_func**  
-**marks_eeg_regepochs.m**  
- * Convert a continuous dataset into consecutive epochs of a specified regular length by adding dummy events of a specified type and epoch the data around these events. Alternatively, only insert events for extracting these epochs. May be used to split up continuous data for artefact rejection followed by ICA decomposition. The computed EEG.icaweights and EEG.icasphere matrices may then be exported to the continuous dataset and/or to its epoched descendants.  
- 
-**marks_pop_epoch.m**  
- * Convert a continuous EEG dataset to epoched data by extracting data epochs time locked to specified event types or event indices. May also sub-epoch an already epoched dataset (if sub-epochs are same size or smaller). This pop_function calls epoch(). 
+* **branch_func**  
+  * **marks_eeg_regepochs.m**  
+    * Convert a continuous dataset into consecutive epochs of a specified regular length by adding dummy events of a specified type and epoch the data around these events. Alternatively, only insert events for extracting these epochs. May be used to split up continuous data for artefact rejection followed by ICA decomposition. The computed EEG.icaweights and EEG.icasphere matrices may then be exported to the continuous dataset and/or to its epoched descendants.  
+  * **marks_pop_epoch.m**  
+    * Convert a continuous EEG dataset to epoched data by extracting data epochs time locked to specified event types or event indices. May also sub-epoch an already epoched dataset (if sub-epochs are same size or smaller). This pop_function calls epoch(). 
  
 
 **edit_marks_func** 
