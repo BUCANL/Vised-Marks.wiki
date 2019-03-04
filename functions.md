@@ -1,20 +1,3 @@
-**Table of Contents**
-
-- [Introduction](#introduction)
-- [Function Descriptions](#function-descriptions)
-    - [Marks](#marks)
-    - [Vised](#vised)
-
-# Introduction  
-This plugin uses a multitude of functions, and their descriptions can be found below.
-You can also find the help descriptions of any function by running the command:
-
-```matlab
-help function_name
-```
-
-# Function Descriptions  
-
 The functions used in this extension can be summarised into two categories: **Marks** and **Vised**. The **Marks** functions deal with manipulating the data using the EEG.marks structure, and making sure it is synchronized with the rest of the EEG structure. The **Vised** functions deal with plotting, visualizing, and interacting with the data using the vised scroll plot, as well as setting up all the configuration parameters to perform these functions.
 
 # Marks
