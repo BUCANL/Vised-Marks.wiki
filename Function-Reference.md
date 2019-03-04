@@ -77,8 +77,7 @@ The functions used in this extension can be summarised into two categories: **Ma
 
   * **pop_epochs2continuous.m**  
     * This function calls marks_epochs2continuous(), but with a popup menu to help set up the input arguments.
- 
-  **NOTE:** This function is incomplete because it doesn't actually show a popup window.
+    * **NOTE:** This function is incomplete because it doesn't actually show a popup window.
 
   * **pop_marks_add_label.m**  
     * This function calls marks_add_label(), but with a popup menu to help set up the input arguments.
@@ -98,7 +97,8 @@ The functions used in this extension can be summarised into two categories: **Ma
 
 # Vised
 * **branch_func**  
-  * **ve_eegplot.m**  
+  * **ve_eegplot.m**
+
     * Scroll (horizontally and/or vertically) through multichannel data. Allows vertical scrolling through channels and manual marking and unmarking of data stretches or epochs for rejection.  
  
 
