@@ -20,20 +20,20 @@ Property grid using JIDE implementation, by Levente Hunyadi*
 # Wiki Navigation  
 
 **Set Up**  
-* [Configuration](config)  
-* [Epoching and Concatenating Data](epoching-data) 
+* [Configuration](Configuration)  
+* [Epoching and Concatenating Data](Epoching-and-Concatenating) 
 
 **Editing and Creating Marks**    
-* [Creating Marks Visually](manual-vised-edit)  
-* [Creating Marks by Script](vised)  
-* [Selecting, Editing and Creating Advanced Marks](selecting-marks) 
+* [Editing Marks Visually](Edit-Marks-Visually)  
+* [Editing Marks by Script](Edit-Marks-By-Script)  
+* [Selecting, Editing and Creating Advanced Marks](Selecting-Marks) 
 
 **Marks Design**  
-* [Vised Marks Design and Structures](marks)
-* [Functions](functions)
+* [Vised Marks Design and Structures](Marks-Design)
+* [Functions](Function-Reference)
 
 **Reference and Help**    
-* [Contributing and Contacting Us](contributing)  
+* [Contributing and Contacting Us](Contributing)  
 
 ***
 
