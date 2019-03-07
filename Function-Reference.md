@@ -1,4 +1,4 @@
-The functions used in this extension can be summarised into two categories: **Marks** and **Vised**. The **Marks** functions deal with manipulating the data using the EEG.marks structure, and making sure it is synchronized with the rest of the EEG structure. The **Vised** functions deal with plotting, visualizing, and interacting with the data using the vised scroll plot, as well as setting up all the configuration parameters to perform these functions.
+The functions used in this extension can be summarised into two categories: **Marks** and **Vised**. The **Marks** functions deal with manipulating the data using the EEG.marks structure, and making sure it is synchronized with the rest of the EEG structure. The **Vised** functions deal with plotting, visualizing, and interacting with the data using the vised scroll plot, as well as setting up all the configuration parameters to perform these functions. There is also a top-level function, **eegplugin_vised_marks()**, that sets up the drop-down GUI menus.
 
 # Marks
 * **branch_func**  
@@ -91,7 +91,7 @@ The functions used in this extension can be summarised into two categories: **Ma
     * Merges two or more marks of specified types into one. Usually, this is used to merge all the different types of marks into the **manual** flag array.
 
   * **pop_marks_select_data.m**  
-    * Select a subset of data corresponding to a specified mark label. This function is also called by navigating to **Tools-Marks-Select data** in the drop down menu and populating all the fields in the menu that pops up. See [Selecting Marks](https://github.com/BUCANL/Vised-Marks/wiki/Selecting-and-Editing-Marks#selecting-marks) for more details. Use this function to remove bad time points, channels, or components from the EEG structure. This function also adjusts the EEG.marks structure indices to match the newly purged EEG.data array.
+    * Select a subset of data corresponding to a specified mark label. This function is also called by navigating to **Tools->Marks->Select data** in the drop down menu and populating all the fields in the menu that pops up. See [Selecting Marks](https://github.com/BUCANL/Vised-Marks/wiki/Selecting-and-Editing-Marks#selecting-marks) for more details. Use this function to remove bad time points, channels, or components from the EEG structure. This function also adjusts the EEG.marks structure indices to match the newly purged EEG.data array.
 
 
 # Vised
@@ -104,6 +104,8 @@ The functions used in this extension can be summarised into two categories: **Ma
 * **command_func** 
   * **ve_edit.m**  
     * This function is called whenever a specified key is pressed or the mouse is clicked/moved over an area of the ve_eegplot, and it is meant to edit the data in some way. Usually, this is used for selecting and deselecting time periods, channels, and components to be marked for rejection.
+    * If there are no events near the time point of the button press the user is given the option of either entering a new event into the data or toggling a bad channel status. If the "Edit events" check box is selected the string in the "Event type" edit box will be the "type" of the new event (note that while the "Event editing procedure" popup menu is present in this UI it is only populated by "New"). If the "Toggle bad channel status" check box is selected the bad channel status of the channel identified by the label in the "Channel selection" popup menu will alternate (this alternation affects the EEG.chanlocs.badchan field by setting it to 0 or 1).
+    * If there are events close to the time point of the button press the user is given the option of selecting among existing events (within +/-20 points of the button press) using the "Event close to press" popup menu, then perform a procedure listed in the "Event editing procedure" (New, Edit, Delete). Note: In this case if a new event name is entered into the "Event type" edit box the only procedure that makes sense is "New", but the other options are still available in the "Event editing procedure" popup box and will produce errors if used.
 
   * **ve_update.m**  
     * This function is meant to update the EEG.marks structure to reflect the changes made using the ve_eegplot. This function is called upon pressing the **Update EEG structure** button.
@@ -143,7 +145,7 @@ The functions used in this extension can be summarised into two categories: **Ma
 
   * **pop_ve_edit.m**  
     * Set parameters for editing events from the ve_eegplot figure window.
-    * If there are no events near the time point of the button press the user is given the option of either entering a new event into the data or toggling a bad channel status. If the "Edit events" check box is selected the string in the "Event tupe" edit box will be the "type" of the new event (note that while the "Event editing procedure" popup menu is present in this UI it is only populated by "New"). If the "Toggle bad channel status" check box is selected the bad channel status of the channel identified by the label in the "Channel selection" popup menu will alternate (this alternation affects the EEG.chanlocs.badchan field by setting it to 0 or 1).
+    * If there are no events near the time point of the button press the user is given the option of either entering a new event into the data or toggling a bad channel status. If the "Edit events" check box is selected the string in the "Event type" edit box will be the "type" of the new event (note that while the "Event editing procedure" popup menu is present in this UI it is only populated by "New"). If the "Toggle bad channel status" check box is selected the bad channel status of the channel identified by the label in the "Channel selection" popup menu will alternate (this alternation affects the EEG.chanlocs.badchan field by setting it to 0 or 1).
     * If there are events close to the time point of the button press the user is given the option of selecting among existing events (within +/-20 points of the button press) using the "Event close to press" popup menu, then perform a procedure listed in the "Event editing procedure" (New, Edit, Delete). Note: In this case if a new event name is entered into the "Event type" edit box the only procedure that makes sense is "New", but the other options are still available in the "Event editing procedure" popup box and will produce errors if used.
 
   * **pop_vised.m**  
