@@ -76,8 +76,7 @@ The functions used in this extension can be summarised into two categories: **Ma
     * This function calls marks_continuous2epochs(), but with a popup menu to help set up the input arguments.  
 
   * **pop_epochs2continuous.m**  
-    * This function calls marks_epochs2continuous(), but with a popup menu to help set up the input arguments.
-    * **NOTE:** This function is incomplete because it doesn't actually show a popup window.
+    * This function calls marks_epochs2continuous() when the user selects the option through the drop-down menu in **Tools-> Marks->epoch/concatenate data->Concatenate epochs into continuous data**.
 
   * **pop_marks_add_label.m**  
     * This function calls marks_add_label(), but with a popup menu to help set up the input arguments.
@@ -110,7 +109,7 @@ The functions used in this extension can be summarised into two categories: **Ma
     * This function is meant to update the EEG.marks structure to reflect the changes made using the ve_eegplot. This function is called upon pressing the **Update EEG structure** button.
 
 
-**config_func**
+* **config_func**
   * **init_vised_config.m**  
     * This re-initializes the vised configuration that specifies the parameters for displaying the ve_eegplot to the default values.
 
@@ -153,6 +152,6 @@ The functions used in this extension can be summarised into two categories: **Ma
 
 *** 
 
-*Updated/Verified by Mike Cichonski on 2019-03-01*
+*Updated/Verified by Mike Cichonski on 2019-03-07*
 
 [ :house: **Return to Main Page**](https://github.com/BUCANL/Vised-Marks/wiki)  
