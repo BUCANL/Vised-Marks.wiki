@@ -25,7 +25,7 @@ Property grid using JIDE implementation, by Levente Hunyadi*
 
 **Editing and Creating Marks**    
 * [Editing Marks Visually](Edit-Marks-Visually)  
-* [Editing Marks by Script](Edit-Marks-By-Script)  
+* [Editing Marks by Script](Edit-Marks-by-Script)  
 * [Selecting, Editing and Creating Advanced Marks](Selecting-Marks) 
 
 **Marks Design**  
