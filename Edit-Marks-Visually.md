@@ -9,7 +9,7 @@
 
 # Getting Started
 Editing data using this method is a manual way for you to inspect the scroll data and at the same time mark it up into different components.
-This method can be used before and after [editing the data using scripts](https://github.com/BUCANL/Vised-Marks/wiki/vised), depending on what aspects of the data you are looking at.  Marks can help you visually interpret the data and will also save the marks selections on the data that you have made. This information can be used later to isolate or chop up the data into the different selections.
+This method can be used before and after [editing the data using scripts](https://github.com/BUCANL/Vised-Marks/wiki/Edit-Marks-by-Script), depending on what aspects of the data you are looking at.  Marks can help you visually interpret the data and will also save the marks selections on the data that you have made. This information can be used later to isolate or chop up the data into the different selections.
   
 ![visedmanscrollpolt](http://www.cosc.brocku.ca/~tk11br/vised_marks_wiki/visedmanscrollpolt.png)
 
@@ -20,14 +20,14 @@ In order to start directly editing and placing marks load the scroll data by goi
 The first pop up that shows up should look similar to the figure below.
 ![viseditscrollplot](http://www.cosc.brocku.ca/~tk11br/vised_marks_wiki/viseditscrollplot.png)  
 
-If you haven't already go check out the [Configuration Page](https://github.com/BUCANL/Vised-Marks/wiki/config#configuration) to find out what each of these interface fields are. If you have already created or loaded a configuration file then most of these fields will already be complete.   
+If you haven't already go check out the [Configuration Page](https://github.com/BUCANL/Vised-Marks/wiki/Configuration) to find out what each of these interface fields are. If you have already created or loaded a configuration file then most of these fields will already be complete.   
  *** 
 
 The most important field for this manual editing method is the *key select command [keyselectcommand]* as it is where you can define each of your editing key strokes. You will be creating a cell array of strings that should follow this pattern:  
 * **key_press,function_called('key_action1','key_value1'...'key_action2','key_value2'...)**  
 * Each on a separate line    
 
-First is the keyboard key that you going to assign a certain action to. Next a comma, followed by the function that you be calling with this key press, most commonly this is *ve_eegplot()* or  *ve_edit()*. These functions are explained on the [Functions Page](https://github.com/BUCANL/Vised-Marks/wiki/functions) as well as in the built in Matlab help command.
+First is the keyboard key that you going to assign a certain action to. Next a comma, followed by the function that you be calling with this key press, most commonly this is *ve_eegplot()* or  *ve_edit()*. These functions are explained on the [Functions Page](https://github.com/BUCANL/Vised-Marks/wiki/Function-Reference) as well as in the built in Matlab help command.
 
 ![keyselectcommandpopup](http://www.cosc.brocku.ca/~tk11br/vised_marks_wiki/keyselectcommandpopup.png)   
 
