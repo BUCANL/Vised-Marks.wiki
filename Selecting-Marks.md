@@ -82,7 +82,7 @@ Select the type of mark you are going to edit from the drop down box.
  * Merge:   
 This is the mark(s) that is/are going to be merged.
  * Merge Into:   
-This is the mark that is going to receive the mark information from the mark(s) selected above. It will contain all of its old indices marked, plus any indices that were unique to the merging marks. This is the function used to combined marks into *manual* see [Manual Marks](https://github.com/BUCANL/Vised-Marks/wiki/marks#manual-marks) for reference.   
+This is the mark that is going to receive the mark information from the mark(s) selected above. It will contain all of its old indices marked, plus any indices that were unique to the merging marks. This is the function used to combined marks into *manual* see [Manual Marks](https://github.com/BUCANL/Vised-Marks/wiki/Marks-Design#manual-marks) for reference.   
 For both of these fields you can use the ```|  ...  | ``` button to select from you list of created marks.
 
 ![comobomarks](http://www.cosc.brocku.ca/~tk11br/vised_marks_wiki/comobomarks.png)
@@ -101,5 +101,7 @@ In this GUI you can add, clear or delete you marks.
 These GUIs are very helpful when manually editing files or if you are just getting started. Once you understand how the functions work you can incorporate these actions as function calls and place  them in your scripts. 
 
 *** 
+
+*Updated/Verified by Mike Cichonski on 2019-03-13*
 
 [ :house: **Return to Main Page**](https://git.sharcnet.ca/bucanl_eeglab_extensions/vised_marks/wikis/home)
