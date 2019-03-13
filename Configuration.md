@@ -118,7 +118,7 @@ The second group of configuration options deal with creating a default setting f
 * Reject button label. {default: 'REJECT'}
 
 **Chanel Color [color]**  
-* ['on'|'off'|cell array] Plot channels with different colors. If an RGB cell array {'r' 'b' 'g'}, channels will be plotted using the cell-array color elements in cyclic order {default:'off'}. 
+* ['on'|'off'|cell array] Plot channels with different colors. If an RGB cell array {'r' 'g' 'b'}, channels will be plotted using the cell-array color elements in cyclic order {default:'off'}. 
 
 **Axis Marking Color [wincolor]**  
 * [color] Color to use to mark data stretches or epochs {default: [ 0.7 1 0.9] is the default marking color}.
@@ -157,7 +157,7 @@ This last section of the configuration deals with adjusting how your marks will 
 
 ***  
 
-*Updated/Verified by Mike Cichonski on 2019-02-26*
+*Updated/Verified by Mike Cichonski on 2019-03-13*
 
 [ :arrow_up: Top of Page](#)  
 [ :house: Home](home)
