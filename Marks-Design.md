@@ -94,6 +94,6 @@ Since most marks structures are simply composed of 0's or 1's there are some use
 The marks structure can also take any value between 0 and 1. If the value is not zero it is considered flagged, and as the decimal increases towards 1, the opacity of the mark is increased so that at 1 the mark is in full color and at 0.5 the mark is 50% transparent. This is useful when showing how a particular condition varies throughout time. For example you could normalise the model likelihood values of an AMICA run, so that time periods with low model contribution appear more transparent while areas with high model contribution appear more opaque.
 *** 
 
-*Updated/Verified by Mike Cichonski on 2019-02-27*
+*Updated/Verified by Mike Cichonski on 2019-03-13*
 
 [ :house: **Return to Main Page**](https://github.com/BUCANL/Vised-Marks/wiki)
