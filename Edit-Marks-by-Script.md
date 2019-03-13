@@ -32,7 +32,7 @@ EEG = pop_marks_merge_labels(EEG, 'chan_info', {'manual', 'low_r', 'bridge'}, 't
 % Removes the *manual* channel mark label which deletes the channels stored in the *lnkflags* structure and any others that were merged into manual.
 EEG = pop_marks_select_data(EEG, 'channel marks', [], 'labels', {'manual'}, 'remove', 'on');
 ```
-More information on the marks functions can be found on the [Functions](https://github.com/BUCANL/Vised-Marks/wiki/functions) and [Marks Structure Design](https://github.com/BUCANL/Vised-Marks/wiki/marks) wiki pages. In the *scalpart.htb* script there are many mark labels all merged into *manual*. Areas marked with *manual* are then hidden before the data is passed on to the ICA analysis. If you want to remove a single mark label you can simplify the code to the following, directly rejecting the marks.
+More information on the marks functions can be found on the [Functions](https://github.com/BUCANL/Vised-Marks/wiki/Function-Reference) and [Marks Structure Design](https://github.com/BUCANL/Vised-Marks/wiki/Marks-Design) wiki pages. In the *scalpart.htb* script there are many mark labels all merged into *manual*. Areas marked with *manual* are then hidden before the data is passed on to the ICA analysis. If you want to remove a single mark label you can simplify the code to the following, directly rejecting the marks.
 
 ```matlab
 % REMOVE FLAGGED channels...
@@ -44,6 +44,6 @@ Flagging is crucial to preparing data for further analysis such as ICA because y
 
 ***
 
-*Updated/Verified by Mike Cichonski on 2019-02-26*
+*Updated/Verified by Mike Cichonski on 2019-03-13*
 
 [ :house: **Return to Main Page**](home)
