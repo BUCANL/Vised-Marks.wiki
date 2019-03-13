@@ -1,5 +1,5 @@
 # Tutorial Packages
-The tutorial pipeline package can be downloaded and it contains everything you need to start working with this extension.   :warning: Make sure you set your [default figure renderer](https://git.sharcnet.ca/bucanl_eeglab_extensions/vised_marks/wikis/home#-set-up-figure-renderer) correctly or your plots will not display correctly.
+The tutorial pipeline package can be downloaded and it contains everything you need to start working with this extension.   :warning: Make sure you set your [default figure renderer](https://github.com/BUCANL/Vised-Marks/wiki#warning-set-up-figure-renderer-warning) correctly or your plots will not display correctly.
 Good Luck!
 *** 
 
@@ -17,6 +17,8 @@ Good Luck!
 Please review the pipeline's [Wiki Page](https://git.sharcnet.ca/groups/bucanl_pipelines), to learn about our directory filing system,how the pipeline works, and to find the link for the practice files.
 
 *** 
+
+*Updated/Verified by Mike Cichonski on 2019-03-13*
 
 [ :house: **Return to Main Page**](https://git.sharcnet.ca/bucanl_eeglab_extensions/vised_marks/wikis/home)
 
