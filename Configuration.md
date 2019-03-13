@@ -24,7 +24,7 @@ If you already have a configuration file you can load it by clicking **Load Vise
 ![visedconfig](http://www.cosc.brocku.ca/~tk11br/vised_marks_wiki/visedconfig.png)
 
 # Visual Editing Options  
-The first group of configuration options deal with assigning hotkeys to different plotting functions. These will allow you to quickly add visual marks to the the data scroll plot when using the [Editing Marks Visually](https://github.com/BUCANL/Vised-Marks/wiki/manual-vised-edit) method. 
+The first group of configuration options deal with assigning hotkeys to different plotting functions. These will allow you to quickly add visual marks to the the data scroll plot when using the [Editing Marks Visually](https://github.com/BUCANL/Vised-Marks/wiki/Edit-Marks-Visually) method. 
  
 **Quick Event Create**  
 * String event type to immediately add (without pop up window) when alternate press ([ctrl + left-click] or [right-click]) is executed on the eegplot data axis. This option overwrites any other specification for altselectcommand at run time {Default = '' = no quick event}.
@@ -69,7 +69,7 @@ This select command uses a cell array to capture the field data. Make sure you f
 * **key_press,function_called('key_action1','key_value1'...'key_action2','key_value2'...)**  
 * Each on a separate line      
 
-First is the keyboard key that you going to assign a certain action to. Next a comma, then the function that you be calling with this key press, most commonly this will be *ve_eegplot()* or  *ve_edit()*. The inputs to these functions are explained in more detail on the [Edit Data Visually](https://github.com/BUCANL/Vised-Marks/wiki/manual-vised-edit#editing-marks-visually) page.
+First is the keyboard key that you going to assign a certain action to. Next a comma, then the function that you be calling with this key press, most commonly this will be *ve_eegplot()* or  *ve_edit()*. The inputs to these functions are explained in more detail on the [Edit Data Visually](https://github.com/BUCANL/Vised-Marks/wiki/Edit-Marks-Visually#editing-marks-visually) page.
 
 ![ketstringcommand](http://www.cosc.brocku.ca/~tk11br/vised_marks_wiki/ketstringcommand.png)
 
