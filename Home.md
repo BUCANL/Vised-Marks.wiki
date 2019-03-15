@@ -8,35 +8,6 @@ This extension also provides tools for epoching the data for artefact
 detection then concatenating the data back into a continuous form while storing the 
 rejection information in the "marks" structure.
 
-*** 
-
-*Code written by James A. Desjardins, supported by NSERC funding to Sidney J. Segalowitz
-at the Jack and Nora Walker Centre for Lifespan Development Research (Brock University),
-and a Dedicated Programming award from SHARCNet, Compute Ontario.*
-
-*This package includes the following external tools from the Matlab File Share:
-Property grid using JIDE implementation, by Levente Hunyadi*
-
-# Wiki Navigation  
-
-**Set Up**  
-* [Configuration](Configuration)  
-* [Epoching and Concatenating Data](Epoching-and-Concatenating) 
-
-**Editing and Creating Marks**    
-* [Editing Marks Visually](Edit-Marks-Visually)  
-* [Editing Marks by Script](Edit-Marks-by-Script)  
-* [Selecting, Editing and Creating Advanced Marks](Selecting-Marks) 
-
-**Marks Design**  
-* [Vised Marks Design and Structures](Marks-Design)
-* [Functions](Function-Reference)
-
-**Reference and Help**    
-* [Contributing and Contacting Us](Contributing)  
-
-***
-
 # Getting Started
 The vised marks extension is a multipurpose tool that has many useful features for visualising and editing EEG data. Its functions can be summarised into three main categories:  
 1. Manually edit the data by interacting with the scroll data and placing marks manually.  
@@ -54,21 +25,22 @@ Depending on your operating system and the default setting you are using you may
 set(0, 'DefaultFigureRenderer', 'OpenGL')
 ```
 
-### Copyright
-*Copyright (C) 2017 James Desjardins*
+# Wiki Navigation  
 
-*This program is free software; you can redistribute it and/or modify
-it under the terms of the GNU General Public License as published by
-the Free Software Foundation; either version 2 of the License, or
-(at your option) any later version.*
+**Set Up**  
+* [Configuration](Configuration)  
+* [Epoching and Concatenating Data](Epoching-and-Concatenating) 
 
-*This program is distributed in the hope that it will be useful,
-but WITHOUT ANY WARRANTY; without even the implied warranty of
-MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
-GNU General Public License for more details.*
+**Editing and Creating Marks**    
+* [Editing Marks Visually](Edit-Marks-Visually)  
+* [Editing Marks by Script](Edit-Marks-by-Script)  
+* [Selecting, Editing and Creating Advanced Marks](Selecting-Marks) 
 
-*You should have received a copy of the GNU General Public License
-along with this program (LICENSE.txt file in the root directory); if not, write to the Free Software
-Foundation, Inc., 59 Temple Place, Suite 330, Boston, MA  02111-1307  USA*
+**Marks Design**  
+* [Vised Marks Design and Structures](Marks-Design)
+* [Functions](Function-Reference)
+
+**Reference and Help**    
+* [Contributing and Contacting Us](Contributing) 
 
 [ :arrow_up:  Top of Page](home)
