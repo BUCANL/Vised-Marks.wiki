@@ -3,7 +3,7 @@
 - [Concatenating Data](#concatenating-data)
 
 # Epoching Data
-Epoching data allows time slices to be constructed. It is important to use the following procedure to epoch the data rather then the native EEGLAB method. This method does the exact same thing as the native EEGLAB epoching except it recognizes the new marks structure inside of the EEG structure, and will not accidentally remove it.
+Epoching data allows time slices to be constructed. It is important to use the following procedure to epoch the data rather than the native EEGLAB method. This method does the exact same thing as the native EEGLAB epoching except it recognizes the new marks structure inside of the EEG structure, and will not accidentally remove it.
 
 To get started go to:
 * *Tools -> Marks -> epoch/concatenate data -> Epoch data into regular intervals*
