@@ -43,8 +43,20 @@ SHARCNET, Compute/Calcul Ontario
 Brock University  
 james.desjardins@computeontario.ca  
 
+**Tyler K. Collins**  
+Research Assistant  
+Cognitive and Affective Neuroscience Laboratory  
+Brock University  
+tk11br@brocku.ca
+
+**Mike Cichonski**  
+Software Developer/Analyst  
+Cognitive and Affective Neuroscience Laboratory  
+Brock University  
+mike.cichonski@gmail.com  
+
 *** 
 
-*Updated/Verified by Mike Cichonski on 2019-02-26*
+*Updated/Verified by Mike Cichonski on 2019-03-15*
 
 [ :house: **Return to Main Page**](https://git.sharcnet.ca/bucanl_eeglab_extensions/vised_marks/wikis/home)
