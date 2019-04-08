@@ -3,7 +3,7 @@ The vised_marks extension for EEGLAB adds editing functions to the native eegplo
 data scrolling figure. Specifically, it allows adding/editing event markers, flagging 
 channels/components, flagging time periods and displaying the 
 properties of the marks structure. This extension provides an interface and "marks" 
-the data structure allowing for the flagging of channels/components and time periods.
+the data structure, allowing for the flagging of channels/components and time periods.
 This extension also provides tools for epoching the data for artefact 
 detection then concatenating the data back into a continuous form while storing the 
 rejection information in the "marks" structure.
