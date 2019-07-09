@@ -41,6 +41,7 @@ set(0, 'DefaultFigureRenderer', 'OpenGL')
 * [Functions](Function-Reference)
 
 **Reference and Help**    
-* [Contributing and Contacting Us](Contributing) 
+* [Contributing](Contributing) 
+* [Contact Us](Contact-us)
 
 [ :arrow_up:  Top of Page](home)
