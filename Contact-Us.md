@@ -8,4 +8,4 @@ tk11br@brocku.ca
 
 *** 
 
-[ :house: **Return to Main Page**](https://github.com/BUCANL/BIDS-Lossless-EEG/wiki)
+[ :house: **Return to Main Page**](https://github.com/BUCANL/Vised-Marks/wiki)
