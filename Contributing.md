@@ -45,6 +45,4 @@ tk11br@brocku.ca
 
 *** 
 
-*Updated/Verified by Mike Cichonski on 2019-03-15*
-
-[ :house: **Return to Main Page**](https://git.sharcnet.ca/bucanl_eeglab_extensions/vised_marks/wikis/home)
+[ :house: **Return to Main Page**](https://github.com/BUCANL/Vised-Marks/wiki)
