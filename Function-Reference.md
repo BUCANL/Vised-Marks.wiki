@@ -91,7 +91,7 @@ The functions used in this extension can be summarised into two categories: **Ma
     * Merges two or more marks of specified types into one. Usually, this is used to merge all the different types of marks into the **manual** flag array.
 
   * **pop_marks_select_data.m**  
-    * Select a subset of data corresponding to a specified mark label. This function is also called by navigating to **Tools->Marks->Select data** in the drop down menu and populating all the fields in the menu that pops up. See [Selecting Marks](https://github.com/BUCANL/Vised-Marks/wiki/Selecting-and-Editing-Marks#selecting-marks) for more details. Use this function to remove bad time points, channels, or components from the EEG structure. This function also adjusts the EEG.marks structure indices to match the newly purged EEG.data array.
+    * Select a subset of data corresponding to a specified mark label. This function is also called by navigating to **Tools->Marks->Select data** in the drop down menu and populating all the fields in the menu that pops up. See [Selecting Marks](selecting-marks) for more details. Use this function to remove bad time points, channels, or components from the EEG structure. This function also adjusts the EEG.marks structure indices to match the newly purged EEG.data array.
 
 
 # Vised
