@@ -53,7 +53,7 @@ The component info structure contains the following fields:
 
 # Manual Marks
 
-This is the first mark (index 1) for each of the info structures (time_info, chan_info, and comp_info), and is created with the *label*  **manual**. This structure is usually a dependent array based off of the combined indices of all the other independent flag structures. See [Creating Marks by Script](https://github.com/BUCANL/Vised-Marks/wiki/vised) to find the code that does this. The examples below show how **manual** is the sum of the other marks.
+This is the first mark (index 1) for each of the info structures (time_info, chan_info, and comp_info), and is created with the *label*  **manual**. This structure is usually a dependent array based off of the combined indices of all the other independent flag structures. See [Creating Marks by Script](edit-marks-by-script) to find the code that does this. The examples below show how **manual** is the sum of the other marks.
 
 ***
 
