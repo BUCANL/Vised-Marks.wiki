@@ -15,20 +15,10 @@ set(0, 'DefaultFigureRenderer', 'OpenGL')
 
 # Wiki Navigation
 The following pages function as a reference manual for Vised Marks. Tutorials incorporating the Face13 dataset can be found [here](https://bucanl.github.io/SDC-VISED-MARKS/).
-
-**Set Up**  
-* [Configuration](Configuration)  
-* [Epoching and Concatenating Data](Epoching-and-Concatenating) 
-
-**Editing and Creating Marks**    
-* [Editing Marks Visually](Edit-Marks-Visually)  
-* [Editing Marks by Script](Edit-Marks-by-Script)  
-* [Selecting, Editing and Creating Advanced Marks](Selecting-Marks) 
-
-**Marks Design**  
 * [Vised Marks Design and Structures](Marks-Design)
-* [Functions](Function-Reference)
-
-**Reference and Help**    
-* [Contributing](Contributing) 
+* [Configuration Options](Configuration)  
+* [High Level Function Overview](Function-Reference)
+* [Epoching and Concatenating Data](Epoching-and-Concatenating) 
+* [Editing Marks Visually](Edit-Marks-Visually)
+* [Selecting Data](Selecting-Marks) 
 * [Contact Us](Contact-us)
