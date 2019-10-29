@@ -19,6 +19,6 @@ The following pages function as a reference manual for Vised Marks. Tutorials in
 * [Configuration Options](Configuration)  
 * [High Level Function Overview](Function-Reference)
 * [Epoching and Concatenating Data](Epoching-and-Concatenating) 
-* [Editing Marks Visually](Edit-Marks-Visually)
+* [Editing Marks in Scrollplot](Edit-Marks-Visually)
 * [Selecting Data](Selecting-Marks) 
 * [Contact Us](Contact-us)
