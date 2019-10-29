@@ -1,7 +1,7 @@
 # Vised Configuration  
-The vised configuration editor allows users to customise their vised plot behaviour. The user interface produces a configuration file that can be loaded as the default for future projects.
+The vised configuration editor allows users to customize their vised plot behaviour. The user interface produces a configuration file that can be loaded as the default for future projects.
 
-**Note:** Saving the vised configuration after personalising settings can save a lot of time!
+**Note:** Saving the vised configuration after personalizing settings can save a lot of time!
 
 ![manscrollplotoptionspic](http://www.cosc.brocku.ca/~tk11br/vised_marks_wiki/manscrollplotoptionspic.png)
 
@@ -148,9 +148,6 @@ This last section of the configuration deals with adjusting how your marks will 
 **Marks Surface Plot Transparency [marks_col_alpha]**   
 * Alpha is a value between 0 and 1 where 0 = transparent and 1 = opaque {default .7}.  
 
-***  
+***
 
-*Updated/Verified by Mike Cichonski on 2019-03-13*
-
-[ :arrow_up: Top of Page](#)  
 [ :house: Home](home)
