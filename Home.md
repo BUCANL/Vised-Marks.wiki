@@ -15,6 +15,9 @@ set(0, 'DefaultFigureRenderer', 'OpenGL')
 
 # Wiki Navigation
 The following pages function as a reference manual for Vised Marks. Tutorials incorporating the Face13 dataset can be found [here](https://bucanl.github.io/SDC-VISED-MARKS/).
+
+A slightly outdated but still useful video tutorial can be found [here](https://www.youtube.com/watch?v=M-BlkI3NbiM).
+
 * [Vised Marks Design and Structures](Marks-Design)
 * [Configuration Options](Configuration)  
 * [High Level Function Overview](Function-Reference)
