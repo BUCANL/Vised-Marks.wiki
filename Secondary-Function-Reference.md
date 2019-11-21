@@ -42,29 +42,6 @@ Notes: This file is only called by eeglab.m at start time.
 Typical use:
 
 See also: eeglab, pop_vised
-
-Copyright (C) 2017 Brock University Cognitive and Affective Neuroscience Lab
-
-Code written by James A. Desjardins, Allan Campopiano, and Andrew Lofts
-
-This program is free software; you can redistribute it and/or modify
-it under the terms of the GNU General Public License as published by
-the Free Software Foundation; either version 2 of the License, or
-(at your option) any later version.
-
-This program is distributed in the hope that it will be useful,
-but WITHOUT ANY WARRANTY; without even the implied warranty of
-MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
-GNU General Public License for more details.
-
-You should have received a copy of the GNU General Public License
-along with this program (LICENSE.txt file in the root directory); if not, 
-write to the Free Software Foundation, Inc., 59 Temple Place,
-Suite 330, Boston, MA  02111-1307  USA
-
-
-
-
 ```
 
 ## [EEG,com]=pop_marks_event_gap(EEG,event_type,crit_dur_ms,new_label,new_color,varargin)
@@ -105,11 +82,7 @@ interval     - Either 'off', or an ordered cell array representing the
                start and stop points of some interval. Can be used to
                mark rest or break periods inside of a task. Elements of
                the ordered cell array must be the same as event_type.
-
 ```
-
-## [EEG,com]=pop_continuous2epochs(EEG,varargin)
-Documentation needed.
 
 ## [EEG,com]=pop_marks_flag_gap(EEG,mark_label,crit_dur_ms,new_label,new_color,varargin)
 ```
@@ -142,7 +115,6 @@ offsets      - Array size two (e.g. [-1 1]). Allows for marking outside
                element is the offset backwards in time, the second is
                forward in time.
 invert_flags - String; one of: 'on', 'off'. Invert selection.
-
 ```
 
 ## [EEG,com]=pop_marks_select_data(EEG,infotype,indexes,varargin)
@@ -171,12 +143,6 @@ gui    - String; one of: 'on', 'off'
 
 ```
 
-## [marks_struct,com]=pop_marks_add_label(marks_struct,varargin)
-Documentation needed.
-
-## [EEG,com]=pop_epochs2continuous(EEG)
-Documentation needed.
-
 ## [EEG,com]=pop_marks_merge_labels(EEG,infotype,labels,varargin)
 ```
 Function which takes a variable amount of marks structures and merges
@@ -196,7 +162,6 @@ labels   - Cell array of strings to be merged.
 Varargs:
 target_label - String; which label are marks merged into. Default is
                manual.
-
 ```
 
 ## marks_struct = marks_add_label(marks_struct,info_type,mark_prop)
@@ -221,9 +186,6 @@ mark_prop    - Cell array of options to create a mark. Order MATTERS.
                flags=mark_prop{3};
 ```
 
-## marks_struct = marks_init(datasize,ncomps)
-Documentation needed.
-
 ## [EEG] = marks_continuous2epochs(EEG, varargin)
 ```
 ADAPTED FROM eeg_regepochs()
@@ -238,29 +200,7 @@ Optional inputs:
                    {default: [0 recurrence_interval]}
 
 See also: pop_editeventvals(), pop_epoch(), rmbase();
-
-Authors: Hilit Serby, Arnaud Delorme & Scott Makeig, SCCN/INC/UCSD, Sep 02, 2005
-
-Copyright (C) Hilit Serby, SCCN, INC, UCSD, Sep 02, 2005, hilit@sccn.ucsd.edu
-
-This program is free software; you can redistribute it and/or modify
-it under the terms of the GNU General Public License as published by
-the Free Software Foundation; either version 2 of the License, or
-(at your option) any later version.
-
-This program is distributed in the hope that it will be useful,
-but WITHOUT ANY WARRANTY; without even the implied warranty of
-MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
-GNU General Public License for more details.
-
-You should have received a copy of the GNU General Public License
-along with this program; if not, write to the Free Software
-Foundation, Inc., 59 Temple Place, Suite 330, Boston, MA  02111-1307  USA
-
 ```
-
-## EEG=marks_epochs2continuous(EEG)
-Documentation needed.
 
 ## EEG = marks_eeg_regepochs(EEG, varargin)
 ```
@@ -301,25 +241,6 @@ Outputs:
                           epochs.
 
 See also: pop_editeventvals(), pop_epoch(), rmbase();
-
-Authors: Hilit Serby, Arnaud Delorme & Scott Makeig, SCCN/INC/UCSD, Sep 02, 2005
-
-Copyright (C) Hilit Serby, SCCN, INC, UCSD, Sep 02, 2005, hilit@sccn.ucsd.edu
-
-This program is free software; you can redistribute it and/or modify
-it under the terms of the GNU General Public License as published by
-the Free Software Foundation; either version 2 of the License, or
-(at your option) any later version.
-
-This program is distributed in the hope that it will be useful,
-but WITHOUT ANY WARRANTY; without even the implied warranty of
-MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
-GNU General Public License for more details.
-
-You should have received a copy of the GNU General Public License
-along with this program; if not, write to the Free Software
-Foundation, Inc., 59 Temple Place, Suite 330, Boston, MA  02111-1307  USA
-
 ```
 
 ## [EEG, indices, com] = marks_pop_epoch( EEG, events, lim, varargin );
@@ -375,41 +296,13 @@ Outputs:
   OUTEEG     - output dataset
   indices    - indices of accepted events
 
-Authors: Arnaud Delorme and Hilit Serby, SCCN, INC, UCSD, 2001
-
 See also: eeglab, epoch
 
 deprecated
   'timeunit' - Time unit ['seconds'|'points'] If 'seconds,' consider events 
                times to be in seconds. If 'points,' consider events as
                indices into the data array. {default: 'points'}
-
-Copyright (C) 2001 Arnaud Delorme, Salk Institute, arno@salk.edu
-
-This program is free software; you can redistribute it and/or modify
-it under the terms of the GNU General Public License as published by
-the Free Software Foundation; either version 2 of the License, or
-(at your option) any later version.
-
-This program is distributed in the hope that it will be useful,
-but WITHOUT ANY WARRANTY; without even the implied warranty of
-MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
-GNU General Public License for more details.
-
-You should have received a copy of the GNU General Public License
-along with this program; if not, write to the Free Software
-Foundation, Inc., 59 Temple Place, Suite 330, Boston, MA  02111-1307  USA
-
-01-25-02 reformated help & license -ad 
-02-13-02 introduction of 'key', val arguments -ad
-02-13-02 rereferencing of events -ad
-03-18-02 interface and debugging -ad
-03-27-02 interface and debugging -ad & sm
-
 ```
-
-## [critrow,critcol,rowind,colind]=values2flags(EEG,inmeasure,flagdir,flagzcrit,critdir,critmethod,critvalue,chan_win_sd,varargin)
-Documentation needed.
 
 ## [outarray,outind,out_dist]=marks_array2flags(inarray,varargin)
 ```
@@ -478,9 +371,6 @@ z     - Typical Z score calculation for distance. Vals and crit options
 
 ```
 
-## Face13/derivatives/BIDS-Lossless-EEG/code/dependencies/eeglab_lossless/plugins/vised_marks/marks/measure_func/fisherz.m
-No functions found.
-
 ## [EEG,m_neigbr_r,chandist,y,chan_win_sd]=chan_neighbour_r(EEG,nneigbr,method,varargin)
 ```
 This function computes the correlation matricies to be passed to markup functions
@@ -504,7 +394,6 @@ chan_inds  - Arrau pf 1's and 0's marking which channels to consider. See epoch_
 epoch_inds - Array of 1's and 0's marking epochs to consider. Typically
              this array is created via marks_label2index.
 plot_figs  - String; one of: 'on', 'off'.
-
 ```
 
 ## [EEG,data_sd]=chan_variance(EEG,varargin)
@@ -528,23 +417,10 @@ EEG - Standard EEG structure
                Only valid for varmeasure spect.
 ```
 
-## trim_std = ve_trimstd(data,ptrim,dim)
-Documentation needed.
-
-## trm_m = ve_trimmean(data,ptrim,dim)
-Documentation needed.
-
-## out=trimstd(data,percent)
-Documentation needed.
-
-## EEG=reject2marks(EEG)
-Documentation needed.
-
 ## EEG=marks_moveflags(EEG,movetype)
 ```
 movetype  1=append marks structure to the data array.
           2=take appended marks from data array back to marks structure.
-
 ```
 
 ## flags=padflags(EEG,flags,npad,varargin)
@@ -555,13 +431,10 @@ This value can be customized via the vararg 'value'. (e.g. 'value',0.5)
 ```
 
 ## outPnts=mrgOvlPnts(inPnts)
-Documentation needed.
 
 ## flags=marks_bound2flag(bounds,flags)
-Documentation needed.
 
 ## new_labels=marks_match_label(sub_labels,all_labels)
-Documentation needed.
 
 ## out_array=marks_label2index(marks_struct,labels,out_type,varargin)
 ```
@@ -578,15 +451,7 @@ Arguments
 Optional arguments
   invert - String; one of: on, off. If on, the inverse of the query
   exact  - String; one of: on, off. If on, labels argument must exactly match 
-
-
 ```
-
-## ve_edit(varargin)
-Documentation needed.
-
-## EEG = ve_update(EEG)
-Documentation needed.
 
 ## [EEG,com]=pop_vised(EEG, varargin)%data_type, chan_index, event_type, varargin)
 ```
@@ -610,24 +475,6 @@ Calls function EEG=VisEd(EEG,chan_index,event_type);
 
 See also:
   EEGLAB 
-
-Copyright (C) <2008>  <James Desjardins> Brock University
-
-This program is free software; you can redistribute it and/or modify
-it under the terms of the GNU General Public License as published by
-the Free Software Foundation; either version 2 of the License, or
-(at your option) any later version.
-
-This program is distributed in the hope that it will be useful,
-but WITHOUT ANY WARRANTY; without even the implied warranty of
-MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
-GNU General Public License for more details.
-
-You should have received a copy of the GNU General Public License
-along with this program; if not, write to the Free Software
-Foundation, Inc., 59 Temple Place, Suite 330, Boston, MA  02111-1307  USA
-
-START MAIN FUNCTION...
 ```
 
 ## g=pop_ve_edit(g, Latency, EventType, EventIndex, Proc)
@@ -668,28 +515,8 @@ the "Event type" edit box the only procedure that makes sense is "New",
 but the other options are still available in the "Event editing procedure"
 popup box and will produce errors if used.
 
-
 See also:
   EEGLAB, eegplot, VisEd
-
-Copyright (C) <2008>  <James Desjardins> Brock University
-
-This program is free software; you can redistribute it and/or modify
-it under the terms of the GNU General Public License as published by
-the Free Software Foundation; either version 2 of the License, or
-(at your option) any later version.
-
-This program is distributed in the hope that it will be useful,
-but WITHOUT ANY WARRANTY; without even the implied warranty of
-MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
-GNU General Public License for more details.
-
-You should have received a copy of the GNU General Public License
-along with this program; if not, write to the Free Software
-Foundation, Inc., 59 Temple Place, Suite 330, Boston, MA  02111-1307  USA
-
-
-
 ```
 
 ## vised_config = pop_edit_vised_config(fname)
@@ -714,58 +541,18 @@ Outputs:
 
 See also:
   savehtb 
-
-
-Copyright (C) <2006>  <James Desjardins>
-
-This program is free software; you can redistribute it and/or modify
-it under the terms of the GNU General Public License as published by
-the Free Software Foundation; either version 2 of the License, or
-(at your option) any later version.
-
-This program is distributed in the hope that it will be useful,
-but WITHOUT ANY WARRANTY; without even the implied warranty of
-MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
-GNU General Public License for more details.
-
-You should have received a copy of the GNU General Public License
-along with this program; if not, write to the Free Software
-Foundation, Inc., 59 Temple Place, Suite 330, Boston, MA  02111-1307  USA
-
-$Log: pop_runhtb.m edit history...
-
-
-get rid of globals
-
-
 ```
-
-## vised_config = propgrid2visedconfig(propgrid,visedconfig)
-Documentation needed.
-
-## vised_config=init_vised_config
-Documentation needed.
-
-## properties = visedconfig2propgrid(vised_config)
-Documentation needed.
-
-## update_config(config_name,option_string)
-Documentation needed.
 
 ## example_propertygrid
 ```
 Demonstrates how to use the property pane.
 
 See also: PropertyGrid
-
-Copyright 2010 Levente Hunyadi
 ```
 
 ## s = var2str(value)
 ```
 Textual representation of any MatLab value.
-
-Copyright 2009 Levente Hunyadi
 ```
 
 ## value = nestedfetch(obj, name)
@@ -789,12 +576,7 @@ Example:
    disp(value);  prints 23
 
 See also: nestedassign
-
-Copyright 2010 Levente Hunyadi
 ```
-
-## Face13/derivatives/BIDS-Lossless-EEG/code/dependencies/eeglab_lossless/plugins/vised_marks/vised/external/PropertyGrid/PropertyGridField.m
-No functions found.
 
 ## jclass = javaclass(mtype, ndims)
 ```
@@ -808,12 +590,7 @@ ndims:
    the number of dimensions of the MatLab data type
 
 See also: class
-
-Copyright 2009-2010 Levente Hunyadi
 ```
-
-## Face13/derivatives/BIDS-Lossless-EEG/code/dependencies/eeglab_lossless/plugins/vised_marks/vised/external/PropertyGrid/JidePropertyGridField.m
-No functions found.
 
 ## helpdialog(obj)
 ```
@@ -828,18 +605,11 @@ helpdialog(obj)
    gives help on the MatLab object obj
 
 See also: helptext, msgbox
-
-Copyright 2008-2010 Levente Hunyadi
 ```
-
-## Face13/derivatives/BIDS-Lossless-EEG/code/dependencies/eeglab_lossless/plugins/vised_marks/vised/external/PropertyGrid/SampleObject.m
-No functions found.
 
 ## array = arrayfilter(fun, array)
 ```
 Filter elements of array that meet a condition.
-
-Copyright 2010 Levente Hunyadi
 ```
 
 ## list = javaArrayList(array)
@@ -855,23 +625,13 @@ list:
    a java.util.ArrayList instance
 
 See also: javaArray
-
-Copyright 2010 Levente Hunyadi
 ```
-
-## Face13/derivatives/BIDS-Lossless-EEG/code/dependencies/eeglab_lossless/plugins/vised_marks/vised/external/PropertyGrid/PropertyType.m
-No functions found.
-
-## Face13/derivatives/BIDS-Lossless-EEG/code/dependencies/eeglab_lossless/plugins/vised_marks/vised/external/PropertyGrid/MatrixEditor.m
-No functions found.
 
 ## example_matrixeditor
 ```
 Demonstrates how to use the matrix editor.
 
 See also: MatrixEditor
-
-Copyright 2010 Levente Hunyadi
 ```
 
 ## text = helptext(obj)
@@ -880,8 +640,6 @@ Help text associated with a function, class, property or method.
 Spaces are removed as necessary.
 
 See also: helpdialog
-
-Copyright 2008-2010 Levente Hunyadi
 ```
 
 ## ind = strsetmatch(strset, struniversal)
@@ -899,8 +657,6 @@ Output arguments:
 ind:
    a logical vector of which elements of the universal set are found in
    the particular set
-
-Copyright 2010 Levente Hunyadi
 ```
 
 ## strings = strsplit(string, adjoiner)
@@ -914,16 +670,12 @@ adjoiner:
    string separating each neighboring element
 
 See also: pg_strjoin
-
-Copyright 2008-2009 Levente Hunyadi
 ```
 
 ## obj = constructor(obj, varargin)
 ```
 Sets public properties of a MatLab object using a name-value list.
 Properties are traversed in the order they occur in the class definition.
-
-Copyright 2008-2009 Levente Hunyadi
 ```
 
 ## h = findobjuser(fcn, tag)
@@ -940,8 +692,6 @@ tag (optional):
    a string tag to restrict the set of controls to investigate
 
 See also: findobj
-
-Copyright 2010 Levente Hunyadi
 ```
 
 ## example_propertyeditor
@@ -949,12 +699,7 @@ Copyright 2010 Levente Hunyadi
 Demonstrates how to use the property editor.
 
 See also: PropertyEditor
-
-Copyright 2010 Levente Hunyadi
 ```
-
-## Face13/derivatives/BIDS-Lossless-EEG/code/dependencies/eeglab_lossless/plugins/vised_marks/vised/external/PropertyGrid/Contents.m
-No functions found.
 
 ## string = pg_strjoin(adjoiner, strings)
 ```
@@ -967,8 +712,6 @@ strings:
    a cell array of strings to join
 
 See also: strsplit, cell2mat
-
-Copyright 2008-2009 Levente Hunyadi
 ```
 
 ## obj = nestedassign(obj, name, value)
@@ -996,32 +739,13 @@ Example:
    disp(obj.surface.nested);  prints 23
 
 See also: nestedfetch
-
-Copyright 2010 Levente Hunyadi
 ```
-
-## Face13/derivatives/BIDS-Lossless-EEG/code/dependencies/eeglab_lossless/plugins/vised_marks/vised/external/PropertyGrid/SampleNestedObject.m
-No functions found.
-
-## Face13/derivatives/BIDS-Lossless-EEG/code/dependencies/eeglab_lossless/plugins/vised_marks/vised/external/PropertyGrid/PropertyGrid.m
-No functions found.
-
-## result = objectEDT(constructor, varargin)
-Documentation needed.
-
-## Face13/derivatives/BIDS-Lossless-EEG/code/dependencies/eeglab_lossless/plugins/vised_marks/vised/external/PropertyGrid/PropertyEditor.m
-No functions found.
-
-## Face13/derivatives/BIDS-Lossless-EEG/code/dependencies/eeglab_lossless/plugins/vised_marks/vised/external/PropertyGrid/UIControl.m
-No functions found.
 
 ## values = getclassfield(objects, field)
 ```
 Field value of each object in an array or cell array.
 
 See also: getfield
-
-Copyright 2010 Levente Hunyadi
 ```
 
 ## arr = javaStringArray(str)
@@ -1037,8 +761,6 @@ arr:
    a java.lang.String array instance (i.e. java.lang.String[])
 
 See also: javaArray
-
-Copyright 2009-2010 Levente Hunyadi
 ```
 
 ## dependent = getdependentproperties(obj)
@@ -1046,8 +768,6 @@ Copyright 2009-2010 Levente Hunyadi
 Publicly accessible dependent properties of an object.
 
 See also: meta.property
-
-Copyright 2010 Levente Hunyadi
 ```
 
 ## [outvar1] = ve_eegplot(data, varargin); % p1,p2,p3,p4,p5,p6,p7,p8,p9)
@@ -1217,22 +937,6 @@ deprecated
    'colmodif'   - nested cell array of window colors that may be marked/unmarked. Default
                   is current color only.
 
-Copyright (C) 2001 Arnaud Delorme & Colin Humphries, Salk Institute, arno@salk.edu
-
-This program is free software; you can redistribute it and/or modify
-it under the terms of the GNU General Public License as published by
-the Free Software Foundation; either version 2 of the License, or
-(at your option) any later version.
-
-This program is distributed in the hope that it will be useful,
-but WITHOUT ANY WARRANTY; without even the implied warranty of
-MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
-GNU General Public License for more details.
-
-You should have received a copy of the GNU General Public License
-along with this program; if not, write to the Free Software
-Foundation, Inc., 59 Temple Place, Suite 330, Boston, MA  02111-1307  USA
-
 Note for programmers - Internal variable structure:
 All in g. except for Eposition and Eg.spacingwhich are inside the boxes
 gcf
@@ -1249,7 +953,6 @@ gcf
    3 - submean    on or off, subtract the mean
    4 - maxfreq    empty [] if no gfrequency content
 'buttons hold other informations' Eposition for instance hold the current postition
-
 ```
 
 ## vised_config=text2struct_ve(fname)
@@ -1273,35 +976,4 @@ Outputs:
                   Batching file execution.
 
 See also: pop_loadbatchconfig, pop_batch_edit(), pop_runhtb()
-
-Copyright (C) 2013 BUCANL
-
-Code originally written by Allan Campopiano with contributions from 
-James Desjardins and Andrew Lofts, supported by NSERC funding to 
-Sidney J. Segalowitz at the Jack and Nora Walker Canadian Centre for 
-Lifespan Development Research (Brock University), and a Dedicated Programming 
-award from SHARCNet, Compute Ontario.
-
-This program is free software; you can redistribute it and/or modify
-it under the terms of the GNU General Public License as published by
-the Free Software Foundation; either version 2 of the License, or
-(at your option) any later version.
-
-This program is distributed in the hope that it will be useful,
-but WITHOUT ANY WARRANTY; without even the implied warranty of
-MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
-GNU General Public License for more details.
-
-You should have received a copy of the GNU General Public License
-along with this program (LICENSE.txt file in the root directory); if not, 
-write to the Free Software Foundation, Inc., 59 Temple Place,
-Suite 330, Boston, MA  02111-1307  USA
-
 ```
-
-## struct2text_ve(instruct,savename)
-Documentation needed.
-
-## outcell = object2varargin(inobj,exclude)
-Documentation needed.
-
